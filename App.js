@@ -34,7 +34,7 @@ export default function App() {
             Année universitaire : <Text style={styles.value}>2025 / 2026</Text>
           </Text>
           <Text style={styles.label}>
-            ID Étudiant : <Text style={styles.value}>EMSI12345</Text>
+            ID Étudiant : <Text style={styles.value}>C-2025-000012</Text>
           </Text>
         </View>
       </View>
